@@ -78,7 +78,7 @@ Aircraft engines are serviced too early (wasted parts) or too late (failure risk
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 [FlowPilot AI](https://github.com/atef-hadef/SMA_PFE)
+### 🧭 [FlowPilot AI](https://github.com/atef-hadef/flowpilot-ai)
 <sub>END-OF-STUDIES PROJECT · FULL-STACK AI</sub>
 
 AI assistant for **CRM, HR-leave and workflow automation**. Ask in French, get a **generated dashboard** (KPIs, charts, recommendations).
@@ -114,7 +114,7 @@ Upload PDF / DOCX / TXT, **search semantically**, get **answers with citations**
 <tr>
 <td width="50%" valign="top">
 
-### 💬 [Multi-platform Sentiment Analyzer](https://github.com/atef-hadef/deep_learning)
+### 💬 [Multi-platform Sentiment Analyzer](https://github.com/atef-hadef/social-sentiment-analyzer)
 <sub>NLP · DEEP LEARNING</sub>
 
 Collects **Reddit & Twitter** opinions, filters real reviews, analyses sentiment and summarises trends.
@@ -164,9 +164,9 @@ Ask questions in natural language about your **PDF or CSV files**; answers are g
 |---|---|---|
 | **No data leakage** | Metrics that hold up in production | split by engine + train-only scaler → [`preprocess.py`](https://github.com/atef-hadef/industrial-pdm-copilot/blob/main/src/data/preprocess.py) |
 | **One source of truth for inference** | The number on screen is the number measured | [`predict.py`](https://github.com/atef-hadef/industrial-pdm-copilot/blob/main/src/models/predict.py) shared by eval & dashboard |
-| **Tested & automated** | Changes don't silently break things | [60 tests](https://github.com/atef-hadef/SMA_PFE/tree/main/backend/tests) · [CI pipeline](https://github.com/atef-hadef/neuraldoc/blob/main/.github/workflows/ci.yml) |
-| **Explainable ML** | Stakeholders can trust and audit predictions | [SHAP + MLflow artifacts](https://github.com/atef-hadef/SMA_PFE/tree/main/ml/artifacts) |
-| **Safe LLM usage** | The assistant reads data, never writes it | read-only tools + [permission model](https://github.com/atef-hadef/SMA_PFE/blob/main/backend/app/core/permissions.py) |
+| **Tested & automated** | Changes don't silently break things | [60 tests](https://github.com/atef-hadef/flowpilot-ai/tree/main/backend/tests) · [CI pipeline](https://github.com/atef-hadef/neuraldoc/blob/main/.github/workflows/ci.yml) |
+| **Explainable ML** | Stakeholders can trust and audit predictions | [SHAP + MLflow artifacts](https://github.com/atef-hadef/flowpilot-ai/tree/main/ml/artifacts) |
+| **Safe LLM usage** | The assistant reads data, never writes it | read-only tools + [permission model](https://github.com/atef-hadef/flowpilot-ai/blob/main/backend/app/core/permissions.py) |
 | **Honest reporting** | No inflated numbers | limitations stated openly in the READMEs (single seed, synthetic data…) |
 
 <br/>
