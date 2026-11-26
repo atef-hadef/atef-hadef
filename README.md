@@ -83,12 +83,10 @@ Aircraft engines are serviced too early (wasted parts) or too late (failure risk
 
 AI assistant for **CRM, HR-leave and workflow automation**. Ask in French, get a **generated dashboard** (KPIs, charts, recommendations).
 
-| | |
-|---|---|
-| 🤖 **LLM** | intent classification → read-only data tools → dashboard spec (Mistral via OpenRouter, safe fallback) |
-| 📈 **ML** | lead scoring, 5 models compared, **AUC 0.79**, **SHAP** explanations, **MLflow** registry |
-| 🔐 **Security** | JWT + **28 fine-grained permissions** |
-| ✅ **Quality** | **60 backend tests**, 17 React pages, n8n workflows |
+- 🤖 **LLM:** intent classification → read-only data tools → generated dashboard (Mistral via OpenRouter, safe fallback)
+- 📈 **ML:** lead scoring, 5 models compared, **AUC 0.79**, **SHAP** explanations, **MLflow** registry
+- 🔐 **Security:** JWT + **28 fine-grained permissions**
+- ✅ **Quality:** **60 backend tests**, 17 React pages, n8n workflows
 
 `FastAPI` `React` `TypeScript` `PostgreSQL` `scikit-learn` `SHAP` `MLflow` `n8n`
 
@@ -100,12 +98,10 @@ AI assistant for **CRM, HR-leave and workflow automation**. Ask in French, get a
 
 Upload PDF / DOCX / TXT, **search semantically**, get **answers with citations**, and flag documents that don't belong.
 
-| | |
-|---|---|
-| 🔎 **Retrieval** | FAISS cosine search, local `sentence-transformers` with offline fallback |
-| 🧠 **Generation** | LangGraph `retrieve → compose` graph with source citations |
-| 🚨 **Anomalies** | IsolationForest scan of the corpus |
-| ✅ **Quality** | **11 tests**, **GitHub Actions CI**, Docker Compose (API + dashboard) |
+- 🔎 **Retrieval:** FAISS cosine search, local sentence-transformers with offline fallback
+- 🧠 **Generation:** LangGraph *retrieve → compose* graph with source citations
+- 🚨 **Anomalies:** IsolationForest scan of the corpus
+- ✅ **Quality:** **11 tests**, **GitHub Actions CI**, Docker Compose
 
 `FastAPI` `LangGraph` `FAISS` `SQLAlchemy` `Docker` `pytest`
 
